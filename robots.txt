@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nithinreddy22.github.io/formready/sitemap.xml
